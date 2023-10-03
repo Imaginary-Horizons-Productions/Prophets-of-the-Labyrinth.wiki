@@ -1,3 +1,15 @@
+### /adventure
+> Permission Level: SendMessagesInThreads
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+description
+#### /adventure party-stats
+Get info about the current adventure
+#### /adventure inspect-self
+Get your adventure-specific stats
 ### /commands
 
 > Usable in DMs: true
@@ -12,6 +24,18 @@ Get a link to a list of the Prophets of the Labyrinth commands
 > Cooldown: 3 second(s)
 
 Get a link to the Prophets of the Labyrinth Data Policy page
+### /delve
+> Permission Level: SendMessages
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Start a new adventure
+#### labyrinth
+The value to base the run's random events on
+#### seed (optional)
+The value to base the run's random events on
 ### /feedback
 > Permission Level: SendMessages
 
@@ -24,6 +48,24 @@ Provide feedback on this bot to the developers
 > Choices: `bug report`, `feature request`
 
 the type of feedback you'd like to provide
+### /give-up
+> Permission Level: SendMessagesInThreads
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Ends the adventure
+### /invite
+> Permission Level: SendMessagesInThreads
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Invite a friend to an adventure
+#### invitee
+The user's mention
 ### /manual
 
 > Usable in DMs: true
@@ -37,6 +79,46 @@ Look up details on a piece of gear
 Look up details on an item
 #### /manual artifact-info
 Look up details on an artifact
+### /ping
+> Permission Level: SendMessagesInThreads
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Remind delvers to input their vote or move
+### /player-stats
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Get the stats for a user (default: yourself)
+#### user (optional)
+The user's mention
+### /regenerate
+> Permission Level: SendMessagesInThreads
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Regenerate the current room message for an adventure
+### /reset
+> Permission Level: ManageRoles
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Reset player scores for this server
+### /support
+
+> Usable in DMs: true
+
+> Cooldown: 3 second(s)
+
+List ways to support PotL
 ### /version
 
 > Usable in DMs: true
