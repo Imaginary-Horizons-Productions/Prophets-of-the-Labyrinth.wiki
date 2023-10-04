@@ -43,9 +43,9 @@ The value to base the run's random events on
 
 > Cooldown: 3 second(s)
 
-Provide feedback on this bot to the developers
+Provide PotL feedback and get an invite to the test server
 #### feedback-type
-> Choices: `bug report`, `feature request`
+> Choices: `Bug Report`, `Feature Request`, `Balance Suggestion`
 
 the type of feedback you'd like to provide
 ### /give-up
