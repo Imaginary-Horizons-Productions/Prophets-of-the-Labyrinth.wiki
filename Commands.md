@@ -1,3 +1,10 @@
+### /about
+
+> Usable in DMs: true
+
+> Cooldown: 3 second(s)
+
+Get info and contributors to PotL
 ### /adventure
 > Permission Level: SendMessagesInThreads
 
@@ -73,6 +80,8 @@ The user's mention
 > Cooldown: 3 second(s)
 
 Get information about how to play or game entities
+#### /manual glossary
+Get info about individual topics
 #### /manual gear-info
 Look up details on a piece of gear
 #### /manual item-info
