@@ -102,9 +102,9 @@ Remind delvers to input their vote or move
 
 > Cooldown: 3 second(s)
 
-Get the stats for a user (default: yourself)
+Get the overall PotL stats for a user
 #### user (optional)
-The user's mention
+The user's mention (default: yourself)
 ### /regenerate
 > Permission Level: SendMessagesInThreads
 
