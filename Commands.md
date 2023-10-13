@@ -16,7 +16,7 @@ description
 #### /adventure party-stats
 Get info about the current adventure
 #### /adventure inspect-self
-Get your adventure-specific stats
+🔎 Get your adventure-specific stats
 ### /commands
 
 > Usable in DMs: true
