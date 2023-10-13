@@ -110,7 +110,7 @@ The user's mention (default: yourself)
 
 > Usable in DMs: false
 
-> Cooldown: 3 second(s)
+> Cooldown: 30 second(s)
 
 Regenerate the current room message for an adventure
 ### /reset
