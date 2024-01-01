@@ -82,12 +82,14 @@ The user's mention
 Get information about how to play or game entities
 #### /manual glossary
 Get info about individual topics
+#### /manual enemy-info
+Look up details on an enemy
+#### /manual artifact-info
+Look up details on an artifact
 #### /manual gear-info
 Look up details on a piece of gear
 #### /manual item-info
 Look up details on an item
-#### /manual artifact-info
-Look up details on an artifact
 ### /ping
 > Permission Level: SendMessagesInThreads
 
@@ -134,6 +136,8 @@ List ways to support PotL
 
 > Cooldown: 3 second(s)
 
-Get the most recent changes or the full change log
-#### get-recent-changes
-Otherwise get the full change log
+Get the PotL change log
+#### notes-length
+> Choices: `Last version`, `Full change log`
+
+Get the changes in last version or the full change log
