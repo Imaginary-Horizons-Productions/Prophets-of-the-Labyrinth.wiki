@@ -123,6 +123,18 @@ Regenerate the current room message for an adventure
 > Cooldown: 3 second(s)
 
 Reset player scores for this server
+### /share-seed
+> Permission Level: SendMessages
+
+> Usable in DMs: false
+
+> Cooldown: 300 second(s)
+
+Recommend this seed and Labyrinth to someone
+#### user
+The user with whom to share this adventure's seed with
+#### personalized-message (optional)
+A personalized message to send with the share (like the interesting part of the seed)
 ### /support
 
 > Usable in DMs: true
