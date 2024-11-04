@@ -16,6 +16,8 @@ Get info and contributors to PotL
 Get info about the current adventure
 #### /adventure inspect-self
 🔎 Get your adventure-specific stats
+#### /adventure retreat
+End the current adventure by retreating
 ### /commands
 > Usable in: DMs, Servers, and Group DMs
 
@@ -52,14 +54,6 @@ Provide PotL feedback and get an invite to the test server
 > Choices: `Bug Report`, `Feature Request`, `Balance Suggestion`
 
 the type of feedback you'd like to provide
-### /give-up
-> Usable in: Servers
-
-> Cooldown: 3 seconds
-
-> Permission Level: SendMessagesInThreads
-
-Ends the adventure
 ### /invite
 > Usable in: Servers
 
