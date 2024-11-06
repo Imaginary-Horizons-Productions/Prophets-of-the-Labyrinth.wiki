@@ -79,6 +79,8 @@ Look up details on an artifact
 Look up details on a piece of gear
 #### /manual item-info
 Look up details on an item
+#### /manual modifier-info
+Look up details on an modifier
 ### /ping
 > Usable in: Servers
 
