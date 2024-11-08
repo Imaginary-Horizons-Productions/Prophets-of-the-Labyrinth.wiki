@@ -79,6 +79,8 @@ The user's mention
 
 #### /manual glossary
 Get info about individual topics
+#### /manual challenge-info
+Look up details on a challenge
 #### /manual enemy-info
 Look up details on an enemy
 #### /manual artifact-info
