@@ -42,6 +42,14 @@ Start a new adventure
 The value to base the run's random events on
 #### seed (optional)
 The value to base the run's random events on
+### /favorite-pet
+> Usable in: Servers
+
+> Cooldown: 3 seconds
+
+> Permission Level: ViewChannel
+
+Set your favorite pet to bring on adventures by default
 ### /feedback
 > Usable in: DMs, Servers, and Group DMs
 
@@ -81,6 +89,8 @@ Look up details on a piece of gear
 Look up details on an item
 #### /manual modifier-info
 Look up details on an modifier
+#### /manual pet-info
+Look up details on a pet
 ### /ping
 > Usable in: Servers
 
