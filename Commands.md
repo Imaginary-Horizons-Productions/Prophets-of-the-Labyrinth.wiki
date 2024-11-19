@@ -1,10 +1,4 @@
 ## Slash Commands
-### /about
-> Usable in: DMs, Servers, and Group DMs
-
-> Cooldown: 3 seconds
-
-Get info and contributors to PotL
 ### /adventure
 > Usable in: Servers
 
@@ -18,6 +12,44 @@ Get info about the current adventure
 🔎 Get your adventure-specific stats
 #### /adventure retreat
 End the current adventure by retreating
+### /manual
+> Usable in: DMs, Servers, and Group DMs
+
+> Cooldown: 3 seconds
+
+#### /manual glossary
+Get info about individual topics
+#### /manual challenge-info
+Look up details on a challenge
+#### /manual enemy-info
+Look up details on an enemy
+#### /manual artifact-info
+Look up details on an artifact
+#### /manual gear-info
+Look up details on a piece of gear
+#### /manual item-info
+Look up details on an item
+#### /manual modifier-info
+Look up details on an modifier
+#### /manual pet-info
+Look up details on a pet
+### /set-favorite
+> Usable in: Servers
+
+> Cooldown: 3 seconds
+
+> Permission Level: ViewChannel
+
+#### /set-favorite archetype
+Start new adventures as the selected archetype
+#### /set-favorite pet
+Bring the selected pet on adventures by default
+### /about
+> Usable in: DMs, Servers, and Group DMs
+
+> Cooldown: 3 seconds
+
+Get info and contributors to PotL
 ### /commands
 > Usable in: DMs, Servers, and Group DMs
 
@@ -42,14 +74,6 @@ Start a new adventure
 The value to base the run's random events on
 #### seed (optional)
 The value to base the run's random events on
-### /favorite-pet
-> Usable in: Servers
-
-> Cooldown: 3 seconds
-
-> Permission Level: ViewChannel
-
-Set your favorite pet to bring on adventures by default
 ### /feedback
 > Usable in: DMs, Servers, and Group DMs
 
@@ -72,27 +96,6 @@ the type of feedback you'd like to provide
 Invite a friend to an adventure
 #### invitee
 The user's mention
-### /manual
-> Usable in: DMs, Servers, and Group DMs
-
-> Cooldown: 3 seconds
-
-#### /manual glossary
-Get info about individual topics
-#### /manual challenge-info
-Look up details on a challenge
-#### /manual enemy-info
-Look up details on an enemy
-#### /manual artifact-info
-Look up details on an artifact
-#### /manual gear-info
-Look up details on a piece of gear
-#### /manual item-info
-Look up details on an item
-#### /manual modifier-info
-Look up details on an modifier
-#### /manual pet-info
-Look up details on a pet
 ### /ping
 > Usable in: Servers
 
