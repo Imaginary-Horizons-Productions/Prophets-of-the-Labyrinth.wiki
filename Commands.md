@@ -17,22 +17,32 @@ End the current adventure by retreating
 
 > Cooldown: 3 seconds
 
-#### /manual glossary
-Get info about individual topics
-#### /manual challenge-info
-Look up details on a challenge
-#### /manual enemy-info
-Look up details on an enemy
-#### /manual artifact-info
+#### /manual beginners-guide
+Learn or review the basics of the game!
+#### /manual artifact
 Look up details on an artifact
-#### /manual gear-info
+#### /manual challenge
+Look up details on a challenge
+#### /manual enemy
+Look up details on an enemy
+#### /manual gear
 Look up details on a piece of gear
-#### /manual item-info
+#### /manual item
 Look up details on an item
-#### /manual modifier-info
+#### /manual modifier
 Look up details on an modifier
-#### /manual pet-info
+#### /manual pet
 Look up details on a pet
+#### /manual damage-calculation
+Get details on how damage is calculated
+#### /manual elemental-affinity
+Get details about the effects of Combatant's Elemental Affinities
+#### /manual leveling-up
+Get details about leveling-up
+#### /manual speed
+Get details about move order within a round
+#### /manual stagger
+Get details on building up to Stun
 ### /set-favorite
 > Usable in: Servers
 
