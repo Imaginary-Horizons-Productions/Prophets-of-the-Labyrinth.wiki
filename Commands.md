@@ -35,8 +35,8 @@ Look up details on an modifier
 Look up details on a pet
 #### /manual damage-calculation
 Get details on how damage is calculated
-#### /manual elemental-affinity
-Get details about the effects of Combatant's Elemental Affinities
+#### /manual essences
+Get details about the Essence Counter and Essence Match Stagger mechanics
 #### /manual leveling-up
 Get details about leveling-up
 #### /manual speed
