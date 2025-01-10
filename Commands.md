@@ -19,6 +19,8 @@ End the current adventure by retreating
 
 #### /manual beginners-guide
 Learn or review the basics of the game!
+#### /manual archetype
+Look up an Archetype's essence, growth rates, starting gear, and specializations
 #### /manual artifact
 Look up details on an artifact
 #### /manual challenge
