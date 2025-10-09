@@ -98,6 +98,14 @@ Provide PotL feedback and get an invite to the test server
 > Choices: `Bug Report`, `Feature Request`, `Balance Suggestion`
 
 the type of feedback you'd like to provide
+### /guild-draft
+> Usable in: Servers, DMs, and Group DMs
+
+> Cooldown: 3 seconds
+
+> Permission Level: ViewChannel
+
+Draft licenses from the Adventuring Guild to delve as different archetypes or bring different pets
 ### /invite
 > Usable in: Servers
 
